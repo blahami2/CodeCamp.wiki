@@ -20,4 +20,7 @@
     - i.e. remove directory
 - **@Test** - marks method as a test method
 
+### jUnit 4
 
+- **assertThat()** - `java.junit.matchers.JUnitMatchers.*`
+    - self-documenting, descriptive
