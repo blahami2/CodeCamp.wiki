@@ -24,3 +24,10 @@
 
 - **assertThat()** - `java.junit.matchers.JUnitMatchers.*`
     - self-documenting, descriptive
+
+### Annotations
+
+- **@Ignore**
+- **@Test(timeout=XYZ)** - fails when the timeout is exceeded
+- **@Suite** - ...
+- **@Parameters** - check junit4 github
