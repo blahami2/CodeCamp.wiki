@@ -3,6 +3,10 @@
 - Untestable method signifies wrong design
 - Self-documenting
 
+## IntelliJ
+
+- module settings -> modules -> create new folder tests and mark as test
+
 # Test Driven Development
 
 # Frameworks
