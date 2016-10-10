@@ -1,3 +1,8 @@
+# Tests
+- Force programmer to design properly
+- Untestable method signifies wrong design
+- Self-documenting
+
 # Test Driven Development
 
 # Frameworks
@@ -10,9 +15,9 @@
 ## jUnit
 
 - **@Before** - called before each single method, typically called `setUp()`
-    - i.e. - create directory
+    - i.e. create directory
 - **@After** - called after each single method, typically called `tearDown()`
-    - i.e. - remove directory
+    - i.e. remove directory
 - **@Test** - marks method as a test method
 
 
