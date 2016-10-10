@@ -6,6 +6,7 @@
 ## IntelliJ
 
 - module settings -> modules -> create new folder tests and mark as test
+- run with coverage ...
 
 # Test Driven Development
 
