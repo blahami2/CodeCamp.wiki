@@ -12,10 +12,10 @@
 
 # Frameworks
 
-- Spock
-- Groovy
-- Arquillian
-- jUnit
+- [Spock](http://spockframework.org/)
+- [Groovy](http://groovy-lang.org/testing.html)
+- [Arquillian](http://arquillian.org/)
+- [jUnit](http://junit.org/junit4/)
 
 ## jUnit
 
@@ -54,11 +54,11 @@
 
 ## Frameworks
 
-- Mockito
+- [Mockito](http://mockito.org/)
     - Fluent API
     - Easy to use - wicked
     - Enables mock state verification after test
     - Remembers all interactions
-- PowerMockito 
+- [PowerMockito](https://github.com/jayway/powermock/wiki/mockitousage) 
     - multiple hacks for hard-to-test elements
     - usually need for PowerMockito implies bad design
