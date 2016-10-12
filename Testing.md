@@ -51,3 +51,14 @@
 - Class behaviour is described, not directly implemented
 - More complex
 - Smart defaults
+
+## Frameworks
+
+- Mockito
+    - Fluent API
+    - Easy to use
+    - Enables mock state verification after test
+    - Remembers all interactions
+- PowerMockito 
+    - multiple hacks for hard-to-test elements
+    - usually need for PowerMockito implies bad design
