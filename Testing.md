@@ -60,6 +60,14 @@
 - Enables mock state verification after test
 - Remembers all interactions
 
+#### Usage
+```java
+when(mocked.method(param)).thenReturn(something);
+when(mocked.method(param2)).thenThrow(new SomeException());
+
+verify(mocked).method(param);
+```
+
 ### [PowerMockito](https://github.com/jayway/powermock/wiki/mockitousage) 
 - multiple hacks for hard-to-test elements
 - usually need for PowerMockito implies bad design
