@@ -36,3 +36,18 @@
 - **@Test(timeout=XYZ)** - fails when the timeout is exceeded
 - **@Suite** - ...
 - **@Parameters** - check junit4 github
+
+# Mocking
+
+## Stub
+
+- Fake object
+- The simpliest version possible with as little implementation as possible
+- Reusable
+
+## Mock
+
+- Automatically generated class
+- Class behaviour is described, not directly implemented
+- More complex
+- Smart defaults
