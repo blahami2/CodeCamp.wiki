@@ -54,11 +54,12 @@
 
 ## Frameworks
 
-- [Mockito](http://mockito.org/)
-    - Fluent API
-    - Easy to use - wicked
-    - Enables mock state verification after test
-    - Remembers all interactions
-- [PowerMockito](https://github.com/jayway/powermock/wiki/mockitousage) 
-    - multiple hacks for hard-to-test elements
-    - usually need for PowerMockito implies bad design
+### [Mockito](http://mockito.org/)
+- Fluent API
+- Easy to use - wicked
+- Enables mock state verification after test
+- Remembers all interactions
+
+### [PowerMockito](https://github.com/jayway/powermock/wiki/mockitousage) 
+- multiple hacks for hard-to-test elements
+- usually need for PowerMockito implies bad design
