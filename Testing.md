@@ -56,7 +56,7 @@
 
 - Mockito
     - Fluent API
-    - Easy to use
+    - Easy to use - wicked
     - Enables mock state verification after test
     - Remembers all interactions
 - PowerMockito 
