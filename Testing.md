@@ -112,7 +112,7 @@
 - **@Test(timeout=XYZ)** - fails when the timeout is exceeded
 - **@Test(expected=Exception.class)** - fails when Exception is not thrown
 - **@Suite** - ...
-- **@Parameters** - see [jUnit4 github](https://github.com/junit-team/junit4/wiki/parameterized-tests)]
+- **@Parameters** - see [jUnit4 github](https://github.com/junit-team/junit4/wiki/parameterized-tests)
 
 ## Mocking
 
