@@ -63,6 +63,18 @@
 - module settings -> modules -> create new folder tests and mark as test
 - run with coverage ...
 
+## Manual testing
+
+- System.out.println();
+- Debugger
+
+### Debugger
+
+- Part of every modern IDE
+1. Place breakpoints at important lines of code (where you expect to see the interesting values)
+1. See values of every variable in the scope
+1. Step into/out
+1. Traverse execution step by step 
 
 ## Tests
 
