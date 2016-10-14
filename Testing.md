@@ -127,10 +127,16 @@
 
 ##### Usage
 ```java
-when(mocked.method(param)).thenReturn(something);
+// definitions
+SomeAbstractClass mocked1 = mock( SomeAbstractClass.class, Mockito.CALLS_REAL_METHODS ); // mock abstract class with empty default implementations
+SomeClass mocked = mock(SomeClass.class);
+when(mocked.method(param, any())).thenReturn(something);
 when(mocked.method(param2)).thenThrow(new SomeException());
-
+doThrow(new SomeException()).when(mocked).returnVoidMethod();
+// verifications
 verify(mocked).method(param);
+verify(mocked, times(1)).method(any());
+verify(mocked, never()).method(param2);
 ```
 
 #### [PowerMockito](https://github.com/jayway/powermock/wiki/mockitousage) 
