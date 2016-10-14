@@ -12,12 +12,19 @@
 - Performed manually by some person
 - Flexible
 - Time-consuming
+- Possible human error
 
 ### Unit testing
 
 - Automatic tests for individual units of code
 - Does not test application as a whole
-- Usually short, simple and efficient
+- Isolated - should not depend on the environment
+- Detailed with fast feedback - provide detailed feedback about the result as soon as possible
+- Code coverage - tests should cover most of the application's functionality (80% minimum line code coverage)
+- Quick - time is money, build should not be too slow
+- Simple - DAMP (Descriptive and Meaningful Phrases), as easy to understand as possible
+- Self-documenting - tools usually support this (jUnit4, mockito - both simulate natural language)
+- Independent development - ability to develop two mutually dependent components independently (interfaces, mocks, stubs)
 
 ### Integration testing
 
