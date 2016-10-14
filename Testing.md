@@ -93,11 +93,13 @@
 
 #### jUnit
 
+- **@BeforeClass** - called when?
 - **@Before** - called before each single method, typically called `setUp()`
     - i.e. create directory
+- **@Test** - marks method as a test method
 - **@After** - called after each single method, typically called `tearDown()`
     - i.e. remove directory
-- **@Test** - marks method as a test method
+- **@AfterClass** - called when?
 
 ##### jUnit 4
 
