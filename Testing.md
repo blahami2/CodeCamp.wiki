@@ -1,3 +1,32 @@
+# Description
+
+## Manual testing
+
+- Performed manually by some person
+- Flexible
+- Time-consuming
+
+## Unit testing
+
+- Automatic tests for individual units of code
+- Does not test application as a whole
+- Usually short, simple and efficient
+
+## Integration testing
+
+- Tests for component integration
+- Groups of modules combined and tested together
+
+## System testing
+
+- Black-box testing
+- Testing the system as a whole
+- Testing overall performance, stability, security, ...
+
+## Acceptance testing
+
+- Testing based on client's requirements
+
 # Tests
 - Force programmer to design properly
 - Untestable method signifies wrong design
