@@ -140,7 +140,6 @@
 ### Frameworks
 
 #### [Mockito](http://mockito.org/)
-- **TODO**
 - Fluent API
 - Easy to use - wicked
 - Enables mock state verification after test
