@@ -58,6 +58,29 @@
 
 # Test Driven Development
 
+- Development method
+- Not just about testing
+
+## Workflow
+
+1. Write a test that fails (FAIL)
+1. Make the code work (PASS)
+1. Eliminate redundancy (REFACTOR)
+1. Repeat
+
+## Rules of TDD
+
+1. You may not write production code until you have written a failing unit (or acceptance) test
+    - First write tests and make sure they fail without the production code, only then write code that makes them pass
+1. You may not write more of a unit (or acceptance) test than is sufficient to fail, and compilation failures are failures
+    - Do not write very much code ahead, just write some test, fail, implement, pass, write another
+1. You may not write more production code than is sufficient to pass the currently failing test
+    - Do not write more code than is need to pass currently failing tests, go back to 1.
+
+## Resources
+
+- [but UncleBob](http://butunclebob.com/): [TheThreeRulesOfTdd](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
+- [AgileData](http://agiledata.org): [Introduction to Test Driven Development](http://agiledata.org/essays/tdd.html)
 
 # Practical development
 
