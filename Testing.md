@@ -164,3 +164,7 @@ verify(mocked, never()).method(param2);
 #### [PowerMockito](https://github.com/jayway/powermock/wiki/mockitousage) 
 - multiple hacks for hard-to-test elements
 - usually need for PowerMockito implies bad design
+
+# Resources
+
+- Pénzéš, Jiří. CodeCamp. 2016.
