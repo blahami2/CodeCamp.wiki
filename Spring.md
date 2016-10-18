@@ -74,8 +74,42 @@ public class MessagesController {
 
 # Dependency injection
 
+- Injects dependencies based on given preconditions
+- Can inject automatically (based on simple component search)
+- Somewhat replaces the factory pattern
 
+## Elements
 
+### Configuration
+
+- Configuration for the given application context
+- Defines dependencies etc.
+- Annotation `@Congiguration`
+- Often uses annotation `@ComponentScan(...)`, see (Option)[#Options]
+
+### Component
+
+- Defines component to be acknowledged by the framework
+- Annotation `@Component`
+
+## Options
+
+- There are multiple options to define dependencies
+
+## Usage
+
+### Component
+
+```java
+@Component
+public class SimpleFormatter implements Formatter{
+
+    @Override
+    public String format(String message){
+        return message;
+    }
+}
+```
 
 # Spring MVC
 
