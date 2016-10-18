@@ -104,6 +104,7 @@ public class MessagesController {
 ## Options
 
 - There are multiple options to define dependencies
+- Following options can be combined
 
 ### Component scan on package
 
@@ -114,7 +115,34 @@ public class MessagesController {
 @Configuration
 @ComponentScan(basePackages = "org.orgname.projectname.desiredpackagename")
 public class SomeConfiguration {
+}
+```
 
+### Component scan on class's package
+
+- Performs component scan in the package of the given class
+
+```java
+@Configuration
+@ComponentScan(basePackageClasses = SomeClass.class)
+public class LoggerConfiguration {
+}
+```
+
+### Explicit bean definition
+
+- Bean is defined explicitly via the `@Bean` annotation
+- Notice the `@PropertySource` and `@Value` stuff
+
+```java
+@Configuration
+@PropertySource("app-config.properties") // automatically loads properties from given property file
+public class LoggerConfiguration {
+
+    @Bean
+    public SomeClass getSomeClass(@Value("${db.file}") File file) { // automatically initializes file with the provided parameter by value - returns value of the given key from the loaded properties, notice the '${...}' notation
+        return new SomeFileAcceptingClass(file);
+    }
 }
 ```
 
