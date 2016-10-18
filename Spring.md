@@ -198,4 +198,4 @@ public class SimpleFormatter implements Formatter{
 
 # Resources
 
-- Křečan, Lukáš. CodeCamp. 2016. Retrieved from (https://github.com/lukas-krecan/codecamp)[https://github.com/lukas-krecan/codecamp]
+- Křečan, Lukáš. CodeCamp. 2016. Retrieved from [https://github.com/lukas-krecan/codecamp](https://github.com/lukas-krecan/codecamp)
