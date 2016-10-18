@@ -85,7 +85,7 @@ public class MessagesController {
 - Configuration for the given application context
 - Defines dependencies etc.
 - Annotation `@Congiguration`
-- Often uses annotation `@ComponentScan(...)`, see (Option)[#Options]
+- Often uses annotation `@ComponentScan(...)`, see [Option](#Options)
 
 ### Component
 
