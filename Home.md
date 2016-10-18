@@ -8,4 +8,4 @@
     - [Description](https://github.com/blahami2/CodeCamp/wiki/Testing#description)
     - [Test driven development](https://github.com/blahami2/CodeCamp/wiki/Testing#test-driven-development)
     - [Practical development](https://github.com/blahami2/CodeCamp/wiki/Testing#practical-development)
-
+    - [Resources](https://github.com/blahami2/CodeCamp/wiki/Testing#resources)
