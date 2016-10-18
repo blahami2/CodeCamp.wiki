@@ -1,0 +1,78 @@
+# Spring Boot
+
+- Simple Spring application init
+
+## Usage
+
+### Application
+
+```java
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cache.annotation.EnableCaching;
+import org.springframework.context.annotation.Bean;
+
+@SpringBootApplication
+@EnableCaching(proxyTargetClass = true)
+public class Application {
+
+    // can contain Beans
+    @Bean
+    public Java8TimeDialect java8TimeDialect() {
+        return new Java8TimeDialect();
+    }
+
+    public static void main(String[] args) {
+        SpringApplication.run(Application.class, args);
+    }
+}
+```
+
+### Controller
+
+```java
+@Controller // controller annotation
+@RequestMapping("/messages") // mapping for requests
+public class MessagesController {
+    public static final String VIEW_NAME = "showMessages";
+    private final ReadableLogger logger;
+
+    @Autowired // autowired property (see dependency injection section)
+    public MessagesController(ReadableLogger logger) {
+        this.logger = logger;
+    }
+
+    @GetMapping // get request
+    public ModelAndView showMessages() {
+        Map<String, Object> model = new HashMap<>();
+        model.put("message", new Message());
+        return new ModelAndView(VIEW_NAME, model);
+    }
+
+    @PostMapping // post request
+    public String addMessage(@Valid Message message, BindingResult bindingResult) { // TODO
+        if (bindingResult.hasErrors()) {
+            return VIEW_NAME;
+        }
+
+        logger.addMessage(message);
+        return "redirect:/messages";
+    }
+
+    @ModelAttribute("messages") // TODO
+    public List<Message> getMessages() {
+        return logger.getMessages();
+    }
+}
+```
+
+# Dependency injection
+
+
+
+
+# Spring MVC
+
+# Resources
+
+- Křečan, Lukáš. CodeCamp. Retrieved from (https://github.com/lukas-krecan/codecamp)[https://github.com/lukas-krecan/codecamp]
