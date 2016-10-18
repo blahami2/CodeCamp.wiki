@@ -77,6 +77,15 @@ public class MessagesController {
 - Injects dependencies based on given preconditions
 - Can inject automatically (based on simple component search)
 - Somewhat replaces the factory pattern
+- Workflow
+    1. The project is scanned for components/services/etc.
+    1. Such elements are saved
+    1. During the second iteration, all dependencies are resolved based on the scanned elements
+- Should some dependency be unclear (such as two candidates for one dependency), an exception is thrown at startup
+- Spring searches for components with the following priorities
+    1. XML descriptor
+    1. Annotations
+    1. Names (class, method)
 
 ## Elements
 
@@ -85,7 +94,7 @@ public class MessagesController {
 - Configuration for the given application context
 - Defines dependencies etc.
 - Annotation `@Congiguration`
-- Often uses annotation `@ComponentScan(...)`, see [Option](#Options)
+- Often uses annotation `@ComponentScan(...)`, see [Options](#options)
 
 ### Component
 
@@ -95,6 +104,19 @@ public class MessagesController {
 ## Options
 
 - There are multiple options to define dependencies
+
+### Component scan on package
+
+- Performs component scan in the given package
+- All the components are scanned and acknowledged
+
+```java
+@Configuration
+@ComponentScan(basePackages = "org.orgname.projectname.desiredpackagename")
+public class SomeConfiguration {
+
+}
+```
 
 ## Usage
 
