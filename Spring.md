@@ -6,6 +6,10 @@
 
 ### Application
 
+- Base class launching the Spring context
+- Initializes the framework
+- TODO
+
 ```java
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -29,6 +33,8 @@ public class Application {
 ```
 
 ### Controller
+
+- TODO
 
 ```java
 @Controller // controller annotation
@@ -75,4 +81,4 @@ public class MessagesController {
 
 # Resources
 
-- Křečan, Lukáš. CodeCamp. Retrieved from (https://github.com/lukas-krecan/codecamp)[https://github.com/lukas-krecan/codecamp]
+- Křečan, Lukáš. CodeCamp. 2016. Retrieved from (https://github.com/lukas-krecan/codecamp)[https://github.com/lukas-krecan/codecamp]
