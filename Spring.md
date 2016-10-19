@@ -236,6 +236,11 @@ public class SimpleFormatter implements Formatter{
 - `@Repository`
 - Data layer
 
+## Testing
+
+- TODO
+- See testing/spring -> see resources
+
 # Template engines
 
 ## [Thymeleaf](http://www.thymeleaf.org/)
