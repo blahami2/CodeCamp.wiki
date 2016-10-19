@@ -239,6 +239,7 @@ public class SimpleFormatter implements Formatter{
 
 ## Thymeleaf
 - Uses html naturally (executable without parsing)
+- The whole point is to use valid, which works even without the template engine
 
 ### Example
 
@@ -246,17 +247,22 @@ public class SimpleFormatter implements Formatter{
 ```java
 @GetMapping
 public ModelAndView getMethod(){
-    return new ModelAndView("showmessages", "messages", logger.getMessages());
+    return new ModelAndView("showMessages", "messages", logger.getMessages());
 }
 ```
 
 #### Template
+- messages.html
 ```html
-<html>
-<head>
-</head>
-<body>
-</body>
+<html xmlns:th="http:\\www.thymeleaf.org">
+  <head>
+    ...
+  </head>
+  <body>
+    <span th:each="message : ${messages}">
+      <p><span><span th:text="${message.severity}"> <span th:text="${message.text}"></span></p>
+    </span>
+  </body>
 </html>
 ```
 
