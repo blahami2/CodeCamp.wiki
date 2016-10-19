@@ -9,6 +9,11 @@
 ## Initializer
 
 - Web service for project generating - [http://start.spring.io/](http://start.spring.io/)
+    - use full version (button)
+- Maven/Gradle archetypes
+
+## Description
+- `@SpringBootApplication` wraps several annotations, including `@ComponentScan`, which scans the whole package
 
 ## Usage
 
@@ -42,7 +47,9 @@ public class Application {
 
 ### Controller
 
-- TODO
+- Front controller choses target controller based on mapping
+- Target controller creates model
+- Model is traslated into view using template engine
 
 ```java
 @Controller // controller annotation
@@ -56,14 +63,14 @@ public class MessagesController {
         this.logger = logger;
     }
 
-    @GetMapping // get request
+    @GetMapping // get request -> response
     public ModelAndView showMessages() {
         Map<String, Object> model = new HashMap<>();
         model.put("message", new Message());
         return new ModelAndView(VIEW_NAME, model);
     }
 
-    @PostMapping // post request
+    @PostMapping // post request -> response
     public String addMessage(@Valid Message message, BindingResult bindingResult) { // TODO
         if (bindingResult.hasErrors()) {
             return VIEW_NAME;
