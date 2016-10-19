@@ -276,4 +276,5 @@ public ModelAndView getMethod(){
 # Resources
 
 - Křečan, Lukáš. CodeCamp. 2016. Retrieved from [https://github.com/lukas-krecan/codecamp](https://github.com/lukas-krecan/codecamp)
+- Křečan, Lukáš. CodeCamp. 2016. Retrieved from [https://github.com/lukas-krecan/code-camp-spring](https://github.com/lukas-krecan/code-camp-spring)
 - TODO http://springtutorials.com/spring-ecosystem/
