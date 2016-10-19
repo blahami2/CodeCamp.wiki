@@ -6,6 +6,10 @@
 - Runs inside servlet container
 - [Spring ecosystem](http://springtutorials.com/spring-ecosystem/)
 
+## Initializer
+
+- Web service for project generating - [http://start.spring.io/](http://start.spring.io/)
+
 ## Usage
 
 ### Application
@@ -222,3 +226,4 @@ public class SimpleFormatter implements Formatter{
 # Resources
 
 - Křečan, Lukáš. CodeCamp. 2016. Retrieved from [https://github.com/lukas-krecan/codecamp](https://github.com/lukas-krecan/codecamp)
+- TODO http://springtutorials.com/spring-ecosystem/
