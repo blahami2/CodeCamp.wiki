@@ -14,6 +14,7 @@
 
 ## Description
 - `@SpringBootApplication` wraps several annotations, including `@ComponentScan`, which scans the whole package
+    - or `@Configuration`
 
 ## Usage
 
@@ -55,7 +56,7 @@ public class Application {
 - Annotation `@Controller`
 - Annotation `@RequestMapping(...)` defines mapping
 - Method return type
-    - String => name of the template to be returned
+    - String => name of the template to be returned (should be places in the templates directory)
     - ModelAndView => model and view object
 
 #### Example
@@ -233,6 +234,32 @@ public class SimpleFormatter implements Formatter{
 ### Repository
 - `@Repository`
 - Data layer
+
+# Template engines
+
+## Thymeleaf
+- Uses html naturally (executable without parsing)
+
+### Example
+
+#### Controller
+```java
+@GetMapping
+public ModelAndView getMethod(){
+    return new ModelAndView("showmessages", "messages", logger.getMessages());
+}
+```
+
+#### Template
+```html
+<html>
+<head>
+</head>
+<body>
+</body>
+</html>
+```
+
 
 # Tips
 
