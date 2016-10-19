@@ -10,6 +10,7 @@
 
 - Web service for project generating - [http://start.spring.io/](http://start.spring.io/)
     - use full version (button)
+    - default specifies gradle for eclipse, change it to any IDE
 - Maven/Gradle archetypes
 
 ## Description
@@ -237,7 +238,7 @@ public class SimpleFormatter implements Formatter{
 
 # Template engines
 
-## Thymeleaf
+## [Thymeleaf](http://www.thymeleaf.org/)
 - Uses html naturally (executable without parsing)
 - The whole point is to use valid, which works even without the template engine
 
