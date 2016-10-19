@@ -1,6 +1,6 @@
-# Spring Boot
-
 ![spring_ecosystem](http://cdn.springtutorials.com/wp-content/uploads/2015/11/spring-ecosystem.jpg)
+
+# Spring Boot
 
 - Simple Spring application init
 - Runs inside servlet container
