@@ -51,6 +51,15 @@ public class Application {
 - Target controller creates model
 - Model is traslated into view using template engine
 
+#### Description
+- Annotation `@Controller`
+- Annotation `@RequestMapping(...)` defines mapping
+- Method return type
+    - String => name of the template to be returned
+    - ModelAndView => model and view object
+
+#### Example
+
 ```java
 @Controller // controller annotation
 @RequestMapping("/messages") // mapping for requests
@@ -64,7 +73,7 @@ public class MessagesController {
     }
 
     @GetMapping // get request -> response
-    public ModelAndView showMessages() {
+    public ModelAndView showMessages() { // can contain parameter specification => multiple GetMappings
         Map<String, Object> model = new HashMap<>();
         model.put("message", new Message());
         return new ModelAndView(VIEW_NAME, model);
