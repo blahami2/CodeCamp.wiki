@@ -196,6 +196,20 @@ public class SimpleFormatter implements Formatter{
 
 # Spring MVC
 
+## Elements
+
+### Controller
+- `@Controller`
+- Presentation layer
+
+### Service
+- `@Service`
+- Business layer
+
+### Repository
+- `@Repository`
+- Data layer
+
 # Resources
 
 - Křečan, Lukáš. CodeCamp. 2016. Retrieved from [https://github.com/lukas-krecan/codecamp](https://github.com/lukas-krecan/codecamp)
