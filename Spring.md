@@ -1,6 +1,10 @@
 # Spring Boot
 
+![spring_ecosystem](http://cdn.springtutorials.com/wp-content/uploads/2015/11/spring-ecosystem.jpg)
+
 - Simple Spring application init
+- Runs inside servlet container
+- [Spring ecosystem](http://springtutorials.com/spring-ecosystem/)
 
 ## Usage
 
@@ -209,6 +213,11 @@ public class SimpleFormatter implements Formatter{
 ### Repository
 - `@Repository`
 - Data layer
+
+# Tips
+
+- Avoid Struts
+- Avoid Java EE (without Spring)
 
 # Resources
 
