@@ -3,6 +3,8 @@
     - [Spring Boot](https://github.com/blahami2/CodeCamp/wiki/Spring#spring-boot)
     - [Dependency injection](https://github.com/blahami2/CodeCamp/wiki/Spring#dependency-injection)
     - [Spring MVC](https://github.com/blahami2/CodeCamp/wiki/Spring#spring-mvc)
+    - [Template engines](https://github.com/blahami2/CodeCamp/wiki/Spring#template-engines)
+    - [Tips](https://github.com/blahami2/CodeCamp/wiki/Spring#tips)
     - [Resources](https://github.com/blahami2/CodeCamp/wiki/Spring#resources)
 - [Testing](https://github.com/blahami2/CodeCamp/wiki/Testing)
     - [Description](https://github.com/blahami2/CodeCamp/wiki/Testing#description)
