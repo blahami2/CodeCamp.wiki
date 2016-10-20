@@ -292,4 +292,4 @@ public ModelAndView getMethod(){
 
 - Křečan, Lukáš. CodeCamp. 2016. Retrieved from [https://github.com/lukas-krecan/codecamp](https://github.com/lukas-krecan/codecamp)
 - Křečan, Lukáš. CodeCamp. 2016. Retrieved from [https://github.com/lukas-krecan/code-camp-spring](https://github.com/lukas-krecan/code-camp-spring)
-- TODO http://springtutorials.com/spring-ecosystem/
+- "Spring Framework Ecosystem – Introduction To Spring Projects". Spring Tutorials Blog. N.p., 2015. Web. 20 Oct. 2016. Retrieved from [http://springtutorials.com/spring-ecosystem/](http://springtutorials.com/spring-ecosystem/)
