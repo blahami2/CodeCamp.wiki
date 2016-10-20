@@ -47,20 +47,24 @@ public class Application {
 }
 ```
 
-### Controller
+# Spring components
+
+## Controller
+- `@Controller`
+- Presentation layer
 
 - Front controller choses target controller based on mapping
 - Target controller creates model
 - Model is traslated into view using template engine
 
-#### Description
+### Description
 - Annotation `@Controller`
 - Annotation `@RequestMapping(...)` defines mapping
 - Method return type
     - String => name of the template to be returned (should be places in the templates directory)
     - ModelAndView => model and view object
 
-#### Example
+### Example
 
 ```java
 @Controller // controller annotation
@@ -97,6 +101,32 @@ public class MessagesController {
     }
 }
 ```
+
+## Service
+- `@Service`
+- Business layer
+
+## Repository
+- `@Repository`
+- Data layer
+
+
+
+# Spring MVC
+- The presentation layer in Spring
+     - It's something of an MVC inside MVC
+
+## Elements
+
+### Controller
+- See [Spring components](https://github.com/blahami2/CodeCamp/wiki/Spring#spring-components)
+
+### ModelAndView
+
+## Testing
+
+- TODO
+- See testing/spring -> see resources
 
 # Dependency injection
 
@@ -220,26 +250,6 @@ public class SimpleFormatter implements Formatter{
 }
 ```
 
-# Spring MVC
-
-## Elements
-
-### Controller
-- `@Controller`
-- Presentation layer
-
-### Service
-- `@Service`
-- Business layer
-
-### Repository
-- `@Repository`
-- Data layer
-
-## Testing
-
-- TODO
-- See testing/spring -> see resources
 
 # Template engines
 
