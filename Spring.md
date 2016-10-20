@@ -119,7 +119,7 @@ public class MessagesController {
 ## Elements
 
 ### Controller
-- See [Spring components](https://github.com/blahami2/CodeCamp/wiki/Spring#spring-components)
+- See [Spring components -> Controller](https://github.com/blahami2/CodeCamp/wiki/Spring#controller)
 
 ### ModelAndView
 
