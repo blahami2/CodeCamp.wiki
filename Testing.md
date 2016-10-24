@@ -92,7 +92,7 @@
 
 ### Ping-pong
 
-- See [Dependency injection](https://github.com/blahami2/CodeCamp/wiki/Testing#taking-baby-steps)
+- See [Taking Baby Steps](https://github.com/blahami2/CodeCamp/wiki/Testing#taking-baby-steps)
 - Find a partner (pair-programming)
 - One writes tests, the other implements
 - As a tester
