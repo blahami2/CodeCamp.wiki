@@ -37,5 +37,12 @@
 1. Transaction-scoped persistence context
 1. Extended persistence context
 
+## Databases
+
+### [H2](http://www.h2database.com/html/main.html)
+
+- In-memory/file-based
+- Lightweight embedded
+- Full SQL support
 
 # NoSQL
