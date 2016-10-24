@@ -45,4 +45,13 @@
 - Lightweight embedded
 - Full SQL support
 
+## Libraries
+
+### Hibernate
+
+### [JDBI](http://jdbi.org/)
+
+- Fluent API
+- SQL Object API
+
 # NoSQL
