@@ -26,18 +26,16 @@
 - Must have annotation `@Id`
 - Can have `@GeneratedValue(strategy = GenerationType.AUTO)` etc.
 
-### EntityManager
+### EntityManager = peristence context
 
 - Base service for all persistant operations - controls mapping, communication, data transfer/sychronization, lifecycle
-- `@PersistenceContext`
+- Annotation `@PersistenceContext`
+- There shlould be **exactly one**
+- Connection between instance in memory and database
+- Open/close operations
 
 1. Transaction-scoped persistence context
 1. Extended persistence context
 
-#### Persistence context
-
-- There shlould be **exactly one**
-- Connection between instance in memory and database
-- Open/close operations
 
 # NoSQL
