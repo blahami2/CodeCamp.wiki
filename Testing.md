@@ -90,6 +90,16 @@
 1. Move to 1.
     - (optional: if the timer rings and the refactoring is not complete, revert and start over, otherwise commit)
 
+### Ping-pong
+
+- See [Dependency injection](https://github.com/blahami2/CodeCamp/wiki/Testing#taking-baby-steps)
+- Find a partner (pair-programming)
+- One writes tests, the other implements
+- As a tester
+    - make the other one do as much implementing as possible
+- As an implementer
+    - be lazy, write as little code as possible, returning the exact output the tester expects is legal
+
 ## Resources
 
 - [but UncleBob](http://butunclebob.com/): [TheThreeRulesOfTdd](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
