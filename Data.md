@@ -16,9 +16,15 @@
 - One-to-many
 - Many-to-one
 - Many-to-many
-- Undirected
+- Unidirectional
+- Bidirectional
 - ...
 - **Direction** defines who know about who - the directin of access
+
+#### Id
+
+- Must have annotation `@Id`
+- Can have `@GeneratedValue(strategy = GenerationType.AUTO)` etc.
 
 ### EntityManager
 
