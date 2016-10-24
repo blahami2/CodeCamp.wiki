@@ -32,3 +32,5 @@
 - There shlould be **exactly one**
 - Connection between instance in memory and database
 - Open/close operations
+
+# NoSQL
