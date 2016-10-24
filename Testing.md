@@ -77,6 +77,21 @@
 1. You may not write more production code than is sufficient to pass the currently failing test
     - Do not write more code than is need to pass currently failing tests, go back to 1.
 
+## Techniques
+
+### Taking Baby Steps
+
+- Detailed description: [http://blog.adrianbolboaca.ro/2013/03/taking-baby-steps/](http://blog.adrianbolboaca.ro/2013/03/taking-baby-steps/)
+
+1. Write a single test and make sure it fails (due to test assertion)
+    - (optional: setup a timer for 2 minutes before starting)
+1. Implement code in order to make test green (the smallest step possible - test requires function to return 0 on input of 1? Just return 0 while ignoring input)
+    - (optional: if the timer rings and the test is still red or not ready yet, revert and start over, otherwise commit)
+1. Refactor (if and only if the tests are green)
+    - (optional: reset timer (2 minutes))
+1. Move to 1.
+    - (optional: if the timer rings and the refactoring is not complete, revert and start over, otherwise commit)
+
 ## Resources
 
 - [but UncleBob](http://butunclebob.com/): [TheThreeRulesOfTdd](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
