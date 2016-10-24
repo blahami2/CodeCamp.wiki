@@ -10,4 +10,22 @@
 - Remote => must be Serializable
 - Attributes must not be final, must be private, protected or package-private and offer getter/setter methods
 
-### Context
+#### Multiplicity and direction (relations)
+
+- One-to-one
+- One-to-many
+- Many-to-one
+- Many-to-many
+- Undirected
+- ...
+- **Direction** defines who know about who - the directin of access
+
+### EntityManager
+
+- Base service for all persistant operations - controls mapping, communication, data transfer/sychronization, lifecycle
+
+#### Persistent context
+
+- There shlould be **exactly one**
+- Connection between instance in memory and database
+- Open/close operations
