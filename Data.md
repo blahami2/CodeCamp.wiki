@@ -29,6 +29,7 @@
 ### EntityManager
 
 - Base service for all persistant operations - controls mapping, communication, data transfer/sychronization, lifecycle
+- `@PersistenceContext`
 
 1. Transaction-scoped persistence context
 1. Extended persistence context
