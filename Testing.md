@@ -81,7 +81,7 @@
 
 ### Taking Baby Steps
 
-- Detailed description: [http://blog.adrianbolboaca.ro/2013/03/taking-baby-steps/](http://blog.adrianbolboaca.ro/2013/03/taking-baby-steps/)
+- Detailed description: 
 
 1. Write a single test and make sure it fails (due to test assertion)
     - (optional: setup a timer for 2 minutes before starting)
@@ -96,6 +96,7 @@
 
 - [but UncleBob](http://butunclebob.com/): [TheThreeRulesOfTdd](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
 - [AgileData](http://agiledata.org): [Introduction to Test Driven Development](http://agiledata.org/essays/tdd.html)
+- [Taking Baby Steps]([http://blog.adrianbolboaca.ro/2013/03/taking-baby-steps/](http://blog.adrianbolboaca.ro/2013/03/taking-baby-steps/))
 
 # Practical development
 
