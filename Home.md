@@ -12,5 +12,5 @@
     - [Practical development](https://github.com/blahami2/CodeCamp/wiki/Testing#practical-development)
     - [Resources](https://github.com/blahami2/CodeCamp/wiki/Testing#resources)
 - [Data](https://github.com/blahami2/CodeCamp/wiki/Data)
-    - [SQL](https://github.com/blahami2/CodeCamp/wiki/Testing#sql)
-    - [NoSQL](https://github.com/blahami2/CodeCamp/wiki/Testing#nosql)
+    - [SQL](https://github.com/blahami2/CodeCamp/wiki/Data#sql)
+    - [NoSQL](https://github.com/blahami2/CodeCamp/wiki/Data#nosql)
