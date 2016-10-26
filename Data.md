@@ -72,4 +72,9 @@
 - Row key -> Columns
 - Column -> Value
 
+#### Description
+- Variable number of columns
+- CQL (Cassandra Query Language)
+- Does not support JOIN nor nested SELECT
+
 ## Multimodal
