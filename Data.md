@@ -55,3 +55,21 @@
 - SQL Object API
 
 # NoSQL
+
+## KeyValu
+
+## Document
+
+## Graph
+
+## Column
+
+### Cassandra
+
+#### Data model
+- KeySpace name -> ColumnFamilies
+- ColumnFamily name -> Rows
+- Row key -> Columns
+- Column -> Value
+
+## Multimodal
