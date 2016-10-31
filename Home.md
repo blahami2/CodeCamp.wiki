@@ -14,3 +14,5 @@
 - [Data](https://github.com/blahami2/CodeCamp/wiki/Data)
     - [SQL](https://github.com/blahami2/CodeCamp/wiki/Data#sql)
     - [NoSQL](https://github.com/blahami2/CodeCamp/wiki/Data#nosql)
+- [REST and microservice architeture](https://github.com/blahami2/CodeCamp/wiki/REST-and-microservice-architeture)
+    - [REST API](https://github.com/blahami2/CodeCamp/wiki/REST-and-microservice-architeture#rest-api)
