@@ -24,5 +24,13 @@
 - `PUT`: `/resources/{id}` - filter and update (`update ... where ...`)
 - `DELETE`: `/resources/{id}` - filter and delete (`delete ... where ...`)
 
+## Tools
+
+### Postman
+
+- Simple working with APIs
+- Team sharing
+- Automatic tests
+
 # Resources
 - Fielding, R. 2000. Architectural Styles and the Design of Network-based Software architectures
