@@ -40,6 +40,12 @@
 - Smple readable tests
 - Does nothing else
 
+## JSON in Java
+
+### [Jackson](http://wiki.fasterxml.com/JacksonHome)
+
+### [Gson](https://github.com/google/gson)
+
 ## Tools
 
 ### Postman
