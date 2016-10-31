@@ -14,7 +14,7 @@
     - GET - retrieves data (idempotent?)
     - POST - inserts data 
     - PUT - updates data
-    - DELETE - removes data (idempotent?)
+    - DELETE - removes data
 
 ## Typical REST operations
 
