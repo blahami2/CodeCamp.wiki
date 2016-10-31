@@ -29,6 +29,12 @@
 - `PUT`: `/resources/{id}` - filter and update (`update ... where ...`)
 - `DELETE`: `/resources/{id}` - filter and delete (`delete ... where ...`)
 
+## REST in Java
+
+### [Spring Boot](https://spring.io/guides/gs/actuator-service/)
+
+### [Jersey](https://jersey.java.net/)
+
 ## Tools
 
 ### Postman
