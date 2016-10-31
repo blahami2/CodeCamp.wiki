@@ -9,6 +9,14 @@
 ## CRUD
 
 - **C**reate, **R**ead, **U**pdate, **D**elete
+- Basic operations for data exchange
+- REST operations:
+    - GET - retrieves data (idempotent?)
+    - POST - inserts data 
+    - PUT - updates data
+    - DELETE - removes data (idempotent?)
+
+
 
 # Resources
 - Fielding, R. 2000. Architectural Styles and the Design of Network-based Software architectures
