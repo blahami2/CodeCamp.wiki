@@ -35,6 +35,10 @@
 
 ### [Jersey](https://jersey.java.net/)
 
+- Simple REST APIs
+- Lightweight framework
+- Does nothing else
+
 ## Tools
 
 ### Postman
