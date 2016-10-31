@@ -1,4 +1,5 @@
 - [Home](https://github.com/blahami2/CodeCamp/wiki)
+- [Project](https://github.com/blahami2/CodeCamp/wiki/Project)
 - [Spring](https://github.com/blahami2/CodeCamp/wiki/Spring)
     - [Spring Boot](https://github.com/blahami2/CodeCamp/wiki/Spring#spring-boot)
     - [Dependency injection](https://github.com/blahami2/CodeCamp/wiki/Spring#dependency-injection)
