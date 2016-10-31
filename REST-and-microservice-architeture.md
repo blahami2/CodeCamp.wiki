@@ -11,10 +11,15 @@
 - **C**reate, **R**ead, **U**pdate, **D**elete
 - Basic operations for data exchange
 - HTTP operations:
-    - GET - retrieves data (idempotent?)
+    - GET - retrieves data (idempotent, safe)
     - POST - inserts data 
-    - PUT - updates data
-    - DELETE - removes data
+    - PUT - updates data (idempotent)
+    - DELETE - removes data (idempotent)
+
+### Idempotence
+
+- Operation, which has the same result for multiple calls (given that the resource itself is not changed from the outside between two requests)
+- The resource itself is allowed to change (timestamp, etc.)
 
 ## Typical REST operations
 
