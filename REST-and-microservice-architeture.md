@@ -6,5 +6,9 @@
 - Platform-independent
 - Supports mime types (xml, json, pdf, svg, html, ...) 
 
+## CRUD
+
+- **C**reate, **R**ead, **U**pdate, **D**elete
+
 # Resources
 - Fielding, R. 2000. Architectural Styles and the Design of Network-based Software architectures
