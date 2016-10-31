@@ -37,6 +37,7 @@
 
 - Simple REST APIs
 - Lightweight framework
+- Smple readable tests
 - Does nothing else
 
 ## Tools
