@@ -10,3 +10,8 @@ TODO
 
 - todo github
 - todo slack
+
+# Tools
+- Deployment
+    - Heroku
+    - Docker
