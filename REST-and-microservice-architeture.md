@@ -54,5 +54,17 @@
 - Team sharing
 - Automatic tests
 
+# Microservices
+
+- Small, independent deployment units
+- Technology-independent
+- Infrastructure-independent
+
+## Architecture
+
+- API Gateway
+    - Delegates request to microservices
+    - Handles authorization
+
 # Resources
 - Fielding, R. 2000. Architectural Styles and the Design of Network-based Software architectures
