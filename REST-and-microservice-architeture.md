@@ -67,8 +67,13 @@
     - Handles authorization
 
 # Resources
-- Fielding, R. 2000. Architectural Styles and the Design of Network-based Software architectures
+- Penzéš, Jiří. 2016. CodeCamp
+- Fielding, R. Architectural Styles and the Design of Network-based Software architectures. 2000.
 
 ## Microservices
 
-- TODO (lecture 2.11.2016)
+- [http://microservices.io/](http://microservices.io/)
+- Fowler, Martin. [online](http://martinfowler.com/microservices/)
+- [https://smartbear.com/learn/api-design/what-are-microservices/](https://smartbear.com/learn/api-design/what-are-microservices/)
+- [https://www.nginx.com/blog/introduction-to-microservices/](https://www.nginx.com/blog/introduction-to-microservices/)
+- Newman, Sam. Building Microservices. 2015.
