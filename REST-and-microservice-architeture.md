@@ -68,12 +68,12 @@
 
 # Resources
 - Penzéš, Jiří. 2016. CodeCamp
-- Fielding, R. Architectural Styles and the Design of Network-based Software architectures. 2000.
+- Fielding, R. 2000. Architectural Styles and the Design of Network-based Software architectures.
 
 ## Microservices
 
-- [http://microservices.io/](http://microservices.io/)
-- Fowler, Martin. \[[online](http://martinfowler.com/microservices/)\]
-- [https://smartbear.com/learn/api-design/what-are-microservices/](https://smartbear.com/learn/api-design/what-are-microservices/)
-- [https://www.nginx.com/blog/introduction-to-microservices/](https://www.nginx.com/blog/introduction-to-microservices/)
-- Newman, Sam. Building Microservices. 2015.
+- "Microservices". [http://microservices.io/](http://microservices.io/)
+- Fowler, Martin. "Microservices". \[[online](http://martinfowler.com/microservices/)\].
+- "What are microservices". [https://smartbear.com/learn/api-design/what-are-microservices/](https://smartbear.com/learn/api-design/what-are-microservices/)
+- "Introduction to microservice". [https://www.nginx.com/blog/introduction-to-microservices/](https://www.nginx.com/blog/introduction-to-microservices/)
+- Newman, Sam. 2015. Building Microservices.
