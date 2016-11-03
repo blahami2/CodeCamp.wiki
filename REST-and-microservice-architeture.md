@@ -68,12 +68,12 @@
 
 # Resources
 - Penzéš, Jiří. 2016. CodeCamp
-- Fielding, R. 2000. Architectural Styles and the Design of Network-based Software architectures.
+- FIELDING, R. __Architectural Styles and the Design of Network-based Software architectures__. 2000. ISBN: 0-599-87118-0 
 
 ## Microservices
 
-- "Microservices". [http://microservices.io/](http://microservices.io/)
-- Fowler, Martin. "Microservices". \[[online](http://martinfowler.com/microservices/)\].
-- "What are microservices". [https://smartbear.com/learn/api-design/what-are-microservices/](https://smartbear.com/learn/api-design/what-are-microservices/)
-- "Introduction to microservice". [https://www.nginx.com/blog/introduction-to-microservices/](https://www.nginx.com/blog/introduction-to-microservices/)
-- Newman, Sam. 2015. Building Microservices.
+- __Microservices__ \[online\]. \[cit. 2016-11-03\]. Available from: [http://microservices.io/](http://microservices.io/)
+- __Microservices__ \[online\]. FOWLER, Martin \[cit. 2016-11-03\]. Available from: [http://martinfowler.com/microservices/)](http://martinfowler.com/microservices/).
+- HUSTON, Tom. __What are microservices__ \[online\]. \[cit. 2016-11-03\]. Available from: [https://smartbear.com/learn/api-design/what-are-microservices/](https://smartbear.com/learn/api-design/what-are-microservices/)
+- RICHARDSON, Chris. __Introduction to microservice__ \[online\]. 2015 \[cit. 2016-11-03\]. Available from:  [https://www.nginx.com/blog/introduction-to-microservices/](https://www.nginx.com/blog/introduction-to-microservices/)
+- NEWMAN, Sam. __Building Microservices__. 2015. ISBN: 978-1-4919-5035-7
