@@ -1,4 +1,4 @@
-# Principle
+# Concept
 
 - REST (Representational State Transfer)
     - Accessing resources
@@ -25,5 +25,25 @@
 - ProtocolBuffers (Google)
 - Thrift (Facebook)
 
-# Message queues
+# Transport
+
+## HTTP
+
+- Simple
+- Text
+- Single request/response (before 1.1)
+- Absence of request cancel
+
+### Thrift
+- Facebook
+
+### TCHannel
+- Uber
+
+### Stubby
+- Google
+
+### ZeroMQ
+
+### HTTP/2
 
