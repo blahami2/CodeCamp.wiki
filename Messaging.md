@@ -47,3 +47,14 @@
 
 ### HTTP/2
 
+### MQTT (Message Queuing Telemetry Transport)
+
+- Lightweight
+
+### AMQP (Advanced Message Queuing Protocol)
+
+- Message-oriented middleware
+
+# Message queues
+
+## RabbitMQ (AMQP)
