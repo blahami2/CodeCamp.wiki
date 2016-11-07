@@ -14,11 +14,16 @@
 ## Text
 
 - XML
+    - Too much overhead data
 - JSON
 
 ## Binary
 
-
+- BSON
+    - Binary JSON
+- MessagePack
+- ProtocolBuffers (Google)
+- Thrift (Facebook)
 
 # Message queues
 
