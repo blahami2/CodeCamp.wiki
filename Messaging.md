@@ -73,5 +73,5 @@
     - Producer (published) produces messages
     - Multiple consumers (subscribers) consume the messages
 
-## RabbitMQ (AMQP)
+## [RabbitMQ (AMQP)](https://www.rabbitmq.com/)
 
