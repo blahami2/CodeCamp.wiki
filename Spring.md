@@ -102,6 +102,31 @@ public class MessagesController {
 }
 ```
 
+### Parameters
+
+#### Path variables
+* It is possible to obtain path variables, such as resource id
+* Use mapping -> path with curly braces
+* Use `@PathVariable` annotation
+
+```java
+@RequestMapping( produces = "application/json", method = RequestMethod.PUT, path = "/{id}" )
+public ResponseEntity<RespObject> setData( @PathVariable( "id" ) String id, @RequestBody Data data ) {
+    // ...
+}
+```
+
+#### Request param/body
+
+* Get data from the actual request
+
+```java
+@RequestMapping( method = RequestMethod.GET)
+public ResponseEntity<Data> getData(@RequestParam("regex") String regex, @RequestBody String text){
+     // ...
+}
+```
+
 ## Service
 - `@Service`
 - Business layer
